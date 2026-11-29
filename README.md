@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**nitesh-barnwal/nitesh-barnwal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Nitesh Barnwal 👋
 
-Here are some ideas to get you started:
+### B.Tech CSE Student | Aspiring Data Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science undergraduate at Kalyani Government Engineering College (KGEC), interested in Data Analytics, databases, and problem-solving.
+
+### 🛠️ Technical Skills
+
+- **Database:** SQL, PostgreSQL
+- **Data Analysis:** Microsoft Excel, Data Cleaning, Pivot Tables, VLOOKUP
+- **Data Visualization:** Power BI
+- **Programming:** C, Java
+
+### 📚 Currently Learning
+
+- Advanced SQL and PostgreSQL
+- Power BI and Data Visualization
+- Practical Data Analytics
+
+### 🎯 Areas of Interest
+
+- Data Analytics
+- Business Intelligence
+- Database Management
+- Problem Solving
+
+### 🔗 Connect With Me
+
+- LinkedIn: [Nitesh Barnwal](https://www.linkedin.com/in/nitesh-barnwal)
+- GitHub: [nitesh-barnwal](https://github.com/nitesh-barnwal)
