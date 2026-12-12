@@ -21,7 +21,7 @@ I'm a Computer Science undergraduate at Kalyani Government Engineering College (
   - Created an interactive dashboard using artificial customer and order data.
   - Explored sales trends, product performance, and category distribution.
 
-- **[Power BI Lykaa-Customer-repeat Dashboard](https://github.com/nitesh-barnwal/Lykaa-Sales-dashboard)**
+- **[Power BI Lykaa-Customer-repeat Dashboard](https://github.com/nitesh-barnwal/Nykaa-Sales-dashboard)**
   - Created an interactive dashboard using Lykaa's customer and order data.
   - Explored why new customers are not returning, which acqusition path has more return rate, what should be our next steps.
 
